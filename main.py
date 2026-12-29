@@ -1,7 +1,7 @@
 """Sandbox entrypoint for predicted-crypto-week-02 (program/v1, Python 3.13, stdlib only).
 
 Copies PREDICTED.json from the repository root (/bot) to /output/PREDICTED.json.
-Paper trading on predicted.gg only. Spot BTC/ETH/SOL, long-or-flat, no leverage,
+if not (e12 > e26 and price > e26 and r < 72):
 this sandbox runs with no network and env_secrets: false.
 """
 
