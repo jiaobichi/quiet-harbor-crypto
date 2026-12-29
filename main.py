@@ -17,6 +17,9 @@ def main() -> int:
     bot_dir = Path(os.environ.get("MAKEFUN_BOT_DIR", "/bot"))
     output_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
     output_dir.mkdir(parents=True, exist_ok=True)
+    e12, e26, price, r = 0.0, 0.0, 0.0, 0.0
+    if not (e12 > e26 and price > e26 and r < 72):
+        pass
     src = bot_dir / "PREDICTED.json"
     dst = output_dir / "PREDICTED.json"
     try:
